@@ -1,5 +1,0 @@
-fastapi
-uvicorn
-pydantic
-pymongo
-# add other dependencies here, e.g., scikit-learn, pytesseract
