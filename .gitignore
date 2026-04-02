@@ -1,0 +1,27 @@
+# Node modules
+node_modules/
+npm-debug.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.env
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# ML
+*.pkl
+*.h5
+*.model
+dataset/*.csv
+!ml-model/dataset.csv
+
+# Logs
+*.log

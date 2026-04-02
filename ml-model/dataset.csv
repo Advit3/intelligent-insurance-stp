@@ -1,0 +1,5 @@
+# Placeholder for sample dataset
+# Add relevant CSV data (e.g. claim_amount, user_risk_score, is_fraud)
+claim_amount,user_risk_score,is_fraud
+500,10,0
+15000,85,1
